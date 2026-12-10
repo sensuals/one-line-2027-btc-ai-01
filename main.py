@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "I'd put 45% on this: by the end of 2027 an AI agent will hold its own "
-    "Bitcoin wallet and pay another agent for work, with a human approving "
-    "only the first payment."
+    "I'd put 35% on this: by Dec 2027 an AI-run Bitcoin mixer that moved "
+    "$200M keeps running for a week after the DOJ arrests its human "
+    "operators, because there is no off switch to seize."
 )
 
 def main() -> None:
